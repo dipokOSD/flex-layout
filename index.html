@@ -4,8 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+
+        nav{
+            display: flex;
+            justify-content: space-between;
+        }
+        nav a{
+            text-decoration: none;
+            color: black;
+        }
+        .login-from-containar{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .login-from{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 50%;
+            height: 400px;
+            background-color: blueviolet;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .login-from input{
+            margin-top: 10px;
+            
+        }
+
+    </style>
 </head>
 <body>
+     <nav>
+         <div>
+             <a href="">Home</a>
+             <a href="">Profile</a>
+             <a href="">Blog</a>
+             <a href="">About</a>
+         </div>
+        <a href="">Login</a>
+    </nav>
     
+    <main>
+        <section class="login-from-containar">
+            <div class="login-from">
+             <h3>Please Login</h3>
+             <input type="text" placeholder="Your Email" required>
+             <input type="password" placeholder="Your Password" required>
+             <input type="submit" value="Login">
+        </div>
+        </section>
+       
+    </main>
 </body>
 </html>
